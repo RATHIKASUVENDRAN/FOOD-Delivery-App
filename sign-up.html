@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign_up page</title>
+    <link rel="stylesheet" href="sign-up.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <form action="" method="get">
+    <div class="signup_page">
+        <h1>Sign up</h1>
+        <div class="d2">
+             <i class="fa fa-user"></i>
+        <input type="text" id="name" name="name" placeholder="enter your name" required></div> <br><br>
+        <div class="d2">
+        <i class="fa fa-envelope"></i>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required></div><br><br>
+        <div class="d2">
+            <i class="fa fa-lock"></i>
+        <input type="password" id="password"  name="password" placeholder="Enter your password" required></div> <br><br>
+        <div class="d2">
+            <i class="fa fa-lock"></i>
+        <input type="password" id="confirm_password" name="password" placeholder="Confirm your password" required></div> <br><br>
+        <button id="signup" type="sign-up" value="sign-up">Create an account</button> <br><br>
+        <p id="already"> Already have an acoount?<a href="sign-in.html">Sign in</a></p>
+    </div>
+    </form>
+    <script>
+        document.getElementById("signup").addEventListener("click",function(){
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let password = document.getElementById("password").value.trim();
+    let confirmPassword = document.getElementById("confirm_password").value.trim();
+
+    if (name && email && password && confirmPassword) {
+        window.confirm("Your account has been created successfully");
+    } else {
+        alert("Please fill all the requied details");
+    }
+});
+    </script>
+</body>
+</html>

@@ -1,0 +1,380 @@
+.about{
+    background-color: rgb(151, 222, 151);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position:relative;
+    width:1160px;
+    height:1900px;
+}
+.about>h2{
+    color:white;
+    font-size: 50px;
+    font-style: italic;
+    position: absolute;
+}
+.story>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   left:50px;
+   top:150px;
+border-radius:90px;
+}
+.story>h1{
+    color:black;
+    font-style: italic;
+    font-size: 29px;
+    position: absolute;
+    left:90px;
+    top:100px;
+
+}
+.story>p{
+    color:black;
+    font-style: italic;
+    font-size: 31px;
+    font-weight: bold;
+    position: absolute; 
+    left:350px;
+    width:560px;
+    bottom:1520px;
+    padding:10px;
+
+}
+.mission>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   left:850px;
+   border-radius:90px;
+   top:260px; 
+}
+.mission>h1{
+    color:black;
+    font-style: italic;
+    font-size: 29px;
+    position: absolute;
+    top:390px;
+    left:900px;
+}
+.mission>p{
+    color:black;
+    font-style: italic;
+    font-size: 31px;
+    font-weight: bold;
+    position: absolute; 
+     padding:10px;
+    left:200px;
+    width:450px;
+}
+.Specialties>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   border-radius:90px;
+   left:60px;
+   top:390px;
+}
+.Specialties>h1{
+    color:black;
+    font-style: italic;
+    font-size: 29px;
+    position: absolute;
+   left:40px;
+top:90px;
+top:720px
+
+    
+}
+
+.Specialties>p{
+   color:black;
+    font-style: italic;
+    font-size: 31px;
+    font-weight: bold;
+    position: absolute; 
+    padding:10px;
+    left:310px;
+    width:720px;
+    bottom:780px;
+
+}
+.freshingredients>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+}
+.freshingredients>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    position: absolute; 
+}
+.feedback{
+    background-color: rgb(214, 210, 210);
+    border-radius: 45px;
+    width:320px;
+    height:290px;
+    position: relative;
+    left:370px;
+    padding:20px;
+    top:650px;
+}
+.feedback>h1{
+    color:black;
+    font-style: italic;
+    font-size:20px;
+    font-weight: bold;
+    text-align: center;
+    top:5px;
+    position: absolute;
+}
+.feedback>p{
+    color:black;
+    font-style: italic;
+    font-size:24px;
+    font-weight: bold;
+    
+    
+}
+.content>h1{
+    color:white;
+    font-style: italic;
+    font-size: 40px;
+    font-weight:bolder;
+    position: absolute;
+    left:40px;
+    top:1300px;
+}
+.content>h2{
+    color:white;
+    font-style: italic;
+    font-size: 40px;
+    font-weight:bolder;
+    position: absolute;
+    left:750px;
+    width:400px;
+     top:1300px;
+}
+@media screen and (max-widt:768px){
+    .about{
+    background-color: rgb(151, 222, 151);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position:relative;
+    width:1200px;
+    height:800px;
+}
+.about>h2{
+    color:white;
+    font-size: 50px;
+    font-style: italic;
+    position: absolute;
+}
+.story>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   left:50px;
+   top:150px;
+border-radius:90px;
+}
+.story>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+    left:90px;
+    top:100px;
+
+}
+.story>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute; 
+    left:250px;
+    width:700px;
+
+}
+.mission>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   left:900px;
+   border-radius:90px;
+   top:120px; 
+}
+.mission>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+    top:260px;
+    left:940px;
+}
+.mission>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute;
+    left:80px;
+    width:450px;
+}
+.Specialties>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   border-radius:90px;
+   left:60px;
+   top:140px;
+}
+.Specialties>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+   left:40px;
+top:30px;
+top:500px
+
+    
+}
+
+.Specialties>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute; 
+    left:390px;
+    width:800px;
+
+}
+.freshingredients>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+}
+.freshingredients>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    position: absolute; 
+}
+    
+}
+@media screen and (max-width:375px){
+ .about{
+    background-color: rgb(151, 222, 151);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position:relative;
+    width:1200px;
+    height:800px;
+}
+.about>h2{
+    color:white;
+    font-size: 50px;
+    font-style: italic;
+    position: absolute;
+}
+.story>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   left:50px;
+   top:150px;
+border-radius:90px;
+}
+.story>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+    left:90px;
+    top:100px;
+
+}
+.story>p{
+    color:black;
+    font-style: italic;
+    font-size: 30px;
+    font-weight: bold;
+    position: absolute; 
+    left:250px;
+    width:400px;
+
+}
+.mission>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   left:900px;
+   border-radius:90px;
+   top:190px; 
+}
+.mission>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+    top:260px;
+    left:940px;
+}
+.mission>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute;
+    left:80px;
+    width:450px;
+}
+.Specialties>img{
+   width:200px;
+   height:200px;
+   position: relative;
+   border-radius:90px;
+   left:60px;
+   top:140px;
+}
+.Specialties>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+   left:40px;
+top:30px;
+top:500px
+
+    
+}
+
+.Specialties>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+    position: absolute; 
+    left:390px;
+    width:800px;
+
+}
+.freshingredients>h1{
+    color:black;
+    font-style: italic;
+    font-size: 28px;
+    position: absolute;
+}
+.freshingredients>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    position: absolute; 
+}   
+}

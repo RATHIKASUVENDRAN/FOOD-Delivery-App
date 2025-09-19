@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page </title>
+    <link rel="stylesheet" href="sign-in.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <form action="" method="get" >
+    
+      <div class="login_page">
+      <h1 class="signin">Sign in</h1>
+        <div class="d1">
+            <i class="fa fa-user"></i>
+        <label for="username"></label>
+        <input type="text" id="name" name="name" placeholder="Enter username" required> </div><br><br>
+        <div class="d1">
+            <i class="fa fa-lock"></i>
+        <label for="password"></label>
+        <input type="password" id="password" name="password" placeholder="Enter password" required> </div><br><br>
+        <button id="sign_in" type="sign-in" value="sign in">Sign in </button>
+        <p id="account">Don't have an account?<a href="sign-up.html">Sign up</a></p>
+   </div>
+</form>
+<script>
+    document.getElementById("sign_in").addEventListener("click",function(){
+      let user_name=document.getElementById("username").value.trim();
+      let password=document.getElementById("password").value.trim();
+      if(user_name && password){
+        window.confirm("you have logged in successfully");
+      }  
+      else{
+        alert("username or password is incorrect");
+      }
+    });
+</script>    
+</body>
+</html>

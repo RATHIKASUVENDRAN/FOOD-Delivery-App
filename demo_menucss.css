@@ -1,0 +1,983 @@
+.overall_menu{
+   background-repeat: no-repeat;
+   background-size: cover;
+   width:1024px;
+   height:650px;
+    background-color:black;
+    position:relative;
+
+}
+.overall_menu>h4{
+    color:black;
+    left:150px;
+
+    padding:7px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    top:140px;
+    left:100px;
+    position: absolute;
+}
+.sweet{
+   color:black;
+    left:150px;
+  padding:7px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    font-weight: bolder;
+    position: absolute;
+    left:320px;
+    top:170px;
+
+
+}
+.kaapi{
+    color:black;
+    left:150px;
+   padding:7px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     left:520px;
+     top:170px;
+    
+}
+.juice{
+   color:black;
+    left:150px;
+  padding:7px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     left:720px;
+     top:170px;
+   
+
+}
+.lunch{
+    background-color:white ;
+    border-radius:30px;
+    width:200px;
+    height:30px;
+
+}
+.overall_menu>div{
+    background-color:peachpuff ;
+    border-radius:30px;
+    width:180px;
+    height:30px;  
+}
+.overall_menu>h1{
+color:black;
+font-style: italic;
+font-size:20px;
+top:50px;
+left:240px;
+position:absolute;
+text-align:center;
+padding:10px;
+
+}
+.set{
+border-radius:30px;
+height:30px;
+width:500px;
+background-color: peachpuff;
+position:absolute;
+}
+.menu1>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu1{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    top:250px;
+    left:100px;
+}
+.menu1>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu1 > button {
+    font-size: 25px;
+    font-style: italic;
+    background-color: plum;
+    color: black;
+    border-radius: 30px;
+    width: 100px;
+    height: 40px;
+    padding:4px;
+    cursor: pointer;
+}
+
+.menu2{
+background-color:white;
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:390px;
+    top:250px;
+}
+.menu2>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu2>button{
+   font-size: 25px;
+    font-style: italic;
+    background-color: plum;
+    color: black;
+    border-radius: 30px;
+    width: 100px;
+    height: 40px;
+    padding:4px;
+    cursor: pointer;
+
+}
+.menu2>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu3{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:670px;
+    top:250px;
+}
+.menu3>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+    
+}
+.menu3>button{
+     font-size: 25px;
+    font-style: italic;
+    background-color: plum;
+    color: black;
+    border-radius: 30px;
+    width: 100px;
+    height: 40px;
+    padding:4px;
+    cursor: pointer;
+    
+}
+.menu3>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.submenu{
+     background-repeat: no-repeat;
+   background-size: cover;
+   width:1024px;
+   height:1024px;
+    background-color:rgb(183, 178, 178);
+    position:relative;
+}
+.menu4>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu4{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+   left:90px;
+   top:760px;
+    
+}
+.menu4>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu4>button{
+     font-size: 25px;
+    font-style: italic;
+    background-color: plum;
+    color: black;
+    border-radius: 30px;
+    width: 100px;
+    height: 40px;
+    padding:4px;
+    cursor: pointer;
+  
+}
+.menu5>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu5{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:370px;
+    top:760px;
+   
+   
+}
+.menu5>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu5>button{
+     font-size: 25px;
+    font-style: italic;
+    background-color: plum;
+    color: black;
+    border-radius: 30px;
+    width: 100px;
+    height: 40px;
+    padding:4px;
+    cursor: pointer;
+  
+}
+.menu6>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu6{
+background-color:white;
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    top:760px;
+    left:660px;
+}
+.menu6>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu6>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+.submenu>h4{
+    color:black;
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+left:290px;
+top:5px;
+    position: absolute;
+}
+.lunch1{
+ color:black;
+   top:35px;
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     left:80px;
+    
+}
+.kaapi1{
+   color:black;
+  left:500px;
+     padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+      top:35px;
+}
+.juice1{
+    color:black;
+    left:710px;
+   padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     top:35px;
+    
+}
+.sweets1{
+    background-color:white ;
+    border-radius:30px;
+    width:180px;
+    height:30px;
+    left:250px;
+    position:absolute;
+   
+}
+.submenu>div{
+     background-color:peachpuff ;
+    border-radius:30px;
+    width:180px;
+    height:30px;  
+}
+.menu7>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu7{
+background-color:white;
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:90px;
+    top:1250px;
+    
+}
+.menu7>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu7>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+.menu8>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu8{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:380px;
+     top:1250px;
+    
+   
+   
+}
+.menu8>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu8>button{
+    font-size: 25px;
+    font-style: italic;
+    background-color: plum;
+    color: black;
+    border-radius: 30px;
+    width: 100px;
+    height: 40px;
+    padding:4px;
+    cursor: pointer;
+  
+}
+.menu9>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu9{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:670px;
+    top:1250px;
+}
+.menu9>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu9>button{
+    font-size: 25px;
+    font-style: italic;
+    background-color: plum;
+    color: black;
+    border-radius: 30px;
+    width: 100px;
+    height: 40px;
+    padding:4px;
+    cursor: pointer;
+  
+}
+
+
+.lunch2{
+ color:black;
+  
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+    left:90px;
+  top:1170px;
+    
+}
+.sweets2{
+   color:black;
+ 
+      padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+      left:300px; 
+       top:1170px;
+}
+.juice2{
+    color:black;
+    
+      padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+      left:720px;
+       top:1170px;
+    
+}
+.submenu1>h4{
+    color:black;
+     padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+     top:1145px;
+    left:510px;
+    position: absolute;
+}
+.kaapi2{
+    background-color:white ;
+    border-radius:30px;
+    width:180px;
+    height:30px;
+   
+}
+.submenu1>div{
+     background-color:peachpuff ;
+    border-radius:30px;
+    width:180px;
+    height:30px; 
+   
+}
+@media screen and (max-width:768px) {
+    .overall_menu{
+   background-repeat: no-repeat;
+   background-size: cover;
+   width:1024px;
+   height:650px;
+    background-color:black;
+    position:relative;
+
+}
+.overall_menu>h4{
+    color:black;
+    left:150px;
+
+   padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    top:140px;
+    left:100px;
+    position: absolute;
+}
+.sweet{
+   color:black;
+    left:150px;
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    font-weight: bolder;
+    position: absolute;
+    left:320px;
+    top:170px;
+
+
+}
+.kaapi{
+    color:black;
+    left:150px;
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     left:520px;
+     top:170px;
+    
+}
+.juice{
+   color:black;
+    left:150px;
+     padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     left:720px;
+     top:170px;
+   
+
+}
+.lunch{
+    background-color:white ;
+    border-radius:30px;
+    width:170px;
+    height:30px;
+
+}
+.overall_menu>div{
+    background-color:peachpuff ;
+    border-radius:30px;
+    width:160px;
+    height:30px;  
+}
+.overall_menu>h1{
+color:black;
+font-style: italic;
+font-size:20px;
+top:50px;
+left:240px;
+position:absolute;
+text-align:center;
+padding:10px;
+
+}
+.set{
+border-radius:30px;
+height:30px;
+width:500px;
+background-color: peachpuff;
+position:absolute;
+}
+.menu1>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu1{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    top:250px;
+    left:100px;
+}
+.menu1>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu1>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+   
+}
+.b1{
+    font-style: italic;
+    background-color: plum;
+    color:black;
+    border-radius:30px;
+    width:100px;
+    height:50px;
+}
+.menu2{
+background-color:white;
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:390px;
+    top:250px;
+}
+.menu2>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu2>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+
+}
+.menu2>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu3{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:670px;
+    top:250px;
+}
+.menu3>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+    
+}
+.menu3>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+    
+}
+.menu3>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.submenu{
+     background-repeat: no-repeat;
+   background-size: cover;
+   width:1024px;
+   height:1024px;
+    background-color:rgb(183, 178, 178);
+    position:relative;
+}
+.menu4>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu4{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+   left:90px;
+   top:760px;
+    
+}
+.menu4>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu4>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+.menu5>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu5{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:370px;
+    top:760px;
+   
+   
+}
+.menu5>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu5>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+.menu6>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu6{
+background-color:white;
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    top:760px;
+    left:660px;
+}
+.menu6>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu6>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+.submenu>h4{
+    color:black;
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+left:300px;
+top:5px;
+    position: absolute;
+}
+.lunch1{
+ color:black;
+   top:35px;
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     left:100px;
+    
+}
+.kaapi1{
+   color:black;
+  left:510px;
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+      top:35px;
+}
+.juice1{
+    color:black;
+    left:700px;
+     padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+     top:35px;
+    
+}
+.sweets1{
+    background-color:white ;
+    border-radius:30px;
+    width:170px;
+    height:30px;
+   
+}
+.submenu>div{
+     background-color:peachpuff ;
+    border-radius:30px;
+    width:160px;
+    height:30px;  
+}
+.menu7>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu7{
+background-color:white;
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:90px;
+    top:1250px;
+    
+}
+.menu7>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu7>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+.menu8>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu8{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:380px;
+     top:1250px;
+    
+   
+   
+}
+.menu8>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu8>h2{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+.menu9>img{
+    width:230px;
+    height:230px;
+    border-radius: 8px;
+}
+.menu9{
+background-color:rgb(184, 159, 233);
+    padding:10px;
+    width:230px;
+    border-radius:8px;
+    position: absolute;
+    left:670px;
+    top:1250px;
+}
+.menu9>h3{
+    font-size:20px;
+    color:black;
+     font-style:italic;
+     
+}
+.menu9>button{
+    font-size:25px;
+    color:black;
+    font-style:italic;
+  
+}
+
+
+.lunch2{
+ color:black;
+  
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+    left:110px;
+  top:1170px;
+    
+}
+.sweets2{
+   color:black;
+ 
+    padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+      left:310px; 
+       top:1170px;
+}
+.juice2{
+    color:black;
+    
+ padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+    position: absolute;
+     font-weight: bolder;
+      left:720px;
+       top:1170px;
+    
+}
+.submenu1>h4{
+    color:black;
+   padding:10px;
+    text-align: center;
+    font-style:italic;
+    font-size:20px;
+     top:1145px;
+    left:510px;
+    position: absolute;
+}
+.kaapi2{
+    background-color:white ;
+    border-radius:30px;
+    width:170px;
+    height:30px;
+   
+}
+.submenu1>div{
+     background-color:peachpuff ;
+    border-radius:30px;
+    width:160px;
+    height:30px; 
+   
+}
+    
+}

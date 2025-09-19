@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOUTH INDIAN RESTAURANT</title>
+    <link rel="stylesheet" href="STYLE1.css">
+</head>
+<body>
+   <nav>
+    <a href="home1.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="Order.html">Order</a>
+    <a href="about.html">About</a>
+    <a href="service.html">Service</a>
+    <a href="contact.html">Contact</a>
+   </nav>
+   <div class="bcolor">
+    <img class="food" src="FOOD_IMAGE-removebg-preview.png">
+    <h1>Authentic South Indian Flavors</h1>
+    <p>Experience the rich and aromatic flavors of South India, served with love</p>
+     <h2 class="size">Enjoy 30% off on Weekend</h2>
+     <button class="Order" type="button" id="button1">ORDER NOW</button>
+    <script>
+      document.getElementById("button1").addEventListener("click",function(){
+        window.location.href="sign-in.html";
+      })
+    </script></div>
+     <div class="menusample">   
+    <h1>Discover Our Menu</h1></div>
+
+<div class="containers">
+  <div class="containers1">
+    <img src="kesari.jpg" class="sweet" alt="Sweet">
+    <button type="button" class="foodheading1">Sweet</button>
+  </div>
+  <div class="containers1">
+    <img src="sambarrice.png" alt="Sambar Rice">
+    <button type="button" class="foodheading2">Lunch</button>
+  </div>
+  <div class="containers1">
+    <img src="mango juice.jpg" alt="Mango Juice">
+    <button type="button"class="foodheading3">Juice</button>
+  </div> 
+  <div class="containers1">
+    <img src="filter kaapi.jpg" alt="Filter Coffee">
+    <button type= "button" class="foodheading4">Coffee</button>
+    <script>
+      let buttons=document.getElementsByTagName("button");
+      for(let bu of buttons){
+        bu.addEventListener("click",function(){
+          window.location.href="menu.html";
+        });
+      }
+      
+      
+    </script>
+  </div></div>
+   <div class="cards">
+    <div class="card-container">
+  <div class="card">
+    <img src="kesari.jpg" alt="Kesari" class="dish-img">
+    <h3>Kesari</h3>
+    <p>Kesari is a popular South Indian dessert made from semolina (rava). It has a rich golden-orange color.</p>
+    <h1 class="price">Rs 50</h1>
+  </div>
+
+  <div class="card1">
+    <img src="sambarrice.png" alt="lunch" class="dish-img">
+    <h3>Sambar with steamed rice</h3>
+    <p>Sambar with steamed rice is a classic South Indian meal made with lentils, tamarind, vegetables, and spices.</p>
+    <h1 class="price">Rs 300</h1>
+  </div>
+
+  <div class="card2">
+    <img src="coconut_lime.jpg" alt="lunch" class="dish-img">
+    <h3>Coconut lime</h3>
+    <p>Coconut lime is a refreshing tropical flavor combination that blends creamy coconut with zesty lime.</p>
+    <h1 class="price">Rs 200</h1>
+  </div>
+</div>
+  </div></div>
+   <div class="about">
+    <h2>About us </h2>
+    <img src="hotel-image.jpg" alt="hotel-image">
+    <h1>Dakshin Ruchi Restaurant</h1>
+    <p>Dakshin Ruchi offers a delightful journey through the rich and diverse flavors of South India. From crispy dosas and soft idlis to tangy tamarind rice and creamy coconut chutneys, every dish reflects authentic taste and tradition. Experience heritage on a plate with spices, aromas, and soulful home-style cooking.</p>
+   </div>
+   <div class="service">
+    <div class="service1">
+    <h2>Service </h2>
+    <img src="dine_in.jpg" alt="dine_in">
+    <h4>Dine-In Reservation</h4>
+    <p>Our Dine-In Reservation service offers you the convenience of booking your table in advance for a seamless dining experience. Whether you're planning a family dinner, a casual lunch, or a special celebration, reserve your preferred time and seating with just a few clicks.Skip the wait, enjoy prompt service, and savor our authentic South Indian cuisine in a comfortable and welcoming atmosphere.
+    </p></div>
+   <div class="service2">
+    <img src="delivery.jpg" alt="delivery">
+    <h4>Online Food Delivery</h4>
+    <p>Our food delivery service brings the authentic taste of South India straight to your doorstep. Enjoy freshly prepared dosas, flavorful curries, and traditional sweets delivered hot and fast. With easy online orderingtimely delivery, and quality packaging, we ensure every meal feels like dining at our restaurant — at home</p>
+   </div></div>
+   <div class="contact">
+    <h1>Contact  Us</h1>
+    <footer class="email">
+      <img src="email (3).png" class="email">
+      <h3>chat to us</h3>
+      <h5>Our friendly team is here to help.</h5>
+      <a href="mailto:rave@restaurant.com">rave@restaurant.com</a>
+      
+    </footer>
+    <footer class="placeholder">
+      <img src="placeholder.png" >
+      <h3>Restaurant</h3>
+      <h5>welcome you all</h5>
+      <a href="http:rave.com">London eye,UK</a>
+    </footer>
+    <footer class="telephone">
+      <img src="telephone-symbol-button.png" >
+      <h3>phone</h3>
+      <h5>Mon-sun from 10am to 10pm</h5>
+      <a href="https:rave.com"></a>
+    </footer>
+  </div>

@@ -1,0 +1,433 @@
+.service{
+    background-color:rgb(177, 149, 233);
+    background-repeat:no-repeat ;
+    background-size: cover;
+    width:1000px;
+    height:1600px;
+    position: relative;
+}
+.service>h1{
+  color:white;
+  font-style: italic;
+  font-size:30px;
+  font-weight: bolder;
+  position: absolute;
+  left:550px;
+
+}
+.service1>img{
+  width:400px;
+  height:415px;
+  position: relative;
+  left:80px;
+  top:15px;
+}
+.detail1>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail1>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail1{
+    background-color:rgb(211, 208, 208); 
+    width:400px;
+  height:400px;
+   padding:5px;
+  position: absolute;
+  left: 500px;
+  bottom:1120px;
+}
+.detail1>button{
+  border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    left:140px;
+    position:absolute;
+
+  }
+.service2>img{
+   width:400px;
+  height:410px;
+  position: relative;
+  left:80px;
+  top:40px;
+}
+.detail2>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail2>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail2{
+    background-color:rgb(211, 208, 208); 
+     width:400px;
+  height:400px;
+   padding:5px;
+   left:500px;
+   bottom:680px;
+
+  position: absolute;}
+  .detail2>button{
+    border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    left:140px;
+    position:absolute;
+  }
+
+  .service3>img{
+   width:400px;
+  height:415px;
+  position: relative;
+left:80px;
+  top:60px;
+}
+.detail3>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail3>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail3{
+    background-color:rgb(211, 208, 208); 
+    width:400px;
+  height:400px;
+  position:absolute;
+  left:500px;
+  bottom:250px;
+  padding:5px;
+  top:950px;
+}
+  .b1{
+   border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    position:relative;
+    left:240px;
+  }
+  .thanks{
+    color:white;
+    font-style: italic;
+    font-size: 45px;
+    position: absolute;
+    top:1400px;
+    left:90px;
+  }
+   
+   
+@media screen and (max-width:768px) {
+  .service{
+    background-color:rgb(177, 149, 233);
+    background-repeat:no-repeat ;
+    background-size: cover;
+    width:1000px;
+    height:1600px;
+    position: relative;
+}
+.service>h1{
+  color:white;
+  font-style: italic;
+  font-size:30px;
+  font-weight: bolder;
+  position: absolute;
+  left:550px;
+
+}
+.service1>img{
+  width:400px;
+  height:415px;
+  position: relative;
+  left:80px;
+  top:15px;
+}
+.detail1>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail1>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail1{
+    background-color:rgb(211, 208, 208); 
+    width:400px;
+  height:400px;
+   padding:5px;
+  position: absolute;
+  left: 500px;
+  bottom:1120px;
+}
+.detail1>button{
+  border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    left:140px;
+    position:absolute;
+
+  }
+.service2>img{
+   width:400px;
+  height:410px;
+  position: relative;
+  left:80px;
+  top:40px;
+}
+.detail2>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail2>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail2{
+    background-color:rgb(211, 208, 208); 
+     width:400px;
+  height:400px;
+   padding:5px;
+   left:500px;
+   bottom:680px;
+
+  position: absolute;}
+  .detail2>button{
+    border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    left:140px;
+    position:absolute;
+  }
+
+  .service3>img{
+   width:400px;
+  height:415px;
+  position: relative;
+left:80px;
+  top:60px;
+}
+.detail3>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail3>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail3{
+    background-color:rgb(211, 208, 208); 
+    width:400px;
+  height:400px;
+  position: absolute;
+  left:500px;
+  bottom:250px;
+  padding:5px;
+  top:950px;
+}
+  .b1{
+   border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    position:relative;
+    left:240px;
+  }
+  .thanks{
+    color:white;
+    font-style: italic;
+    font-size: 45px;
+    position: absolute;
+    top:1400px;
+    left:90px;
+  }
+}
+@media screen  and(max-width:375px){
+  .service{
+    background-color:rgb(177, 149, 233);
+    background-repeat:no-repeat ;
+    background-size: cover;
+    width:1000px;
+    height:1600px;
+    position: relative;
+}
+.service>h1{
+  color:white;
+  font-style: italic;
+  font-size:30px;
+  font-weight: bolder;
+  position: absolute;
+  left:550px;
+
+}
+.service1>img{
+  width:400px;
+  height:415px;
+  position: relative;
+  left:80px;
+  top:15px;
+}
+.detail1>h2{
+    color:black;
+    font-style: italic;
+    font-size: 22px;
+    font-weight: bold;
+}
+.detail1>p{
+    color:black;
+    font-style: italic;
+    font-size: 23px;
+}
+.detail1{
+    background-color:rgb(211, 208, 208); 
+    width:450px;
+  height:400px;
+   padding:10px;
+  position: absolute;
+  left: 500px;
+  bottom:1120px;
+}
+.detail1>button{
+  border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    left:140px;
+    position:absolute;
+
+  }
+.service2>img{
+   width:400px;
+  height:410px;
+  position: relative;
+  left:80px;
+  top:40px;
+}
+.detail2>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail2>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail2{
+    background-color:rgb(211, 208, 208); 
+     width:400px;
+  height:400px;
+   padding:5px;
+   left:500px;
+   bottom:680px;
+
+  position: absolute;}
+  .detail2>button{
+    border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    left:140px;
+    position:absolute;
+  }
+
+  .service3>img{
+   width:400px;
+  height:415px;
+  position: relative;
+left:80px;
+  top:60px;
+}
+.detail3>h2{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bold;
+}
+.detail3>p{
+    color:black;
+    font-style: italic;
+    font-size: 20px;
+}
+.detail3{
+    background-color:rgb(211, 208, 208); 
+    width:400px;
+  height:400px;
+  position: absolute;
+  left:500px;
+  bottom:250px;
+  padding:5px;
+  top:950px;
+}
+  .b1{
+   border-radius: 45px;
+    background-color:black;
+    color:white;
+    cursor: pointer;
+    width:100px;
+    height:40px;
+    padding:5px;
+    position:relative;
+    left:240px;
+  }
+  .thanks{
+    color:white;
+    font-style: italic;
+    font-size: 45px;
+    position: absolute;
+    top:1400px;
+    left:90px;
+  }
+  
+}
